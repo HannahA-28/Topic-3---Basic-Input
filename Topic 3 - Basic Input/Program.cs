@@ -4,7 +4,11 @@
     {
         static void Main(string[] args)
         {
-            Console.WriteLine("Hello, World!");
+            string response;
+            Console.WriteLine("Say Hello!");
+            response = Console.ReadLine();
+            Console.WriteLine($"You said: {response}");
+            Console.WriteLine("You said " + response);
         }
     }
 }
